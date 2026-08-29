@@ -1,0 +1,246 @@
+/* Variables de color modernas */
+:root {
+    --bg-color: #f1f5f9;
+    --card-bg: #ffffff;
+    --primary: #6366f1; /* Un violeta/azul tecnológico */
+    --primary-light: #e0e7ff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --accent: #4f46e5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.portfolio-container {
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* HEADER Y FOTO DE PERFIL */
+.hero-section {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%; /* Ajusta la foto para centrar el rostro */
+    border: 5px solid var(--primary-light);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.2);
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    color: var(--text-main);
+    margin-bottom: 5px;
+}
+
+.hero-text h2 {
+    font-size: 1.2rem;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contact-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-item {
+    background: var(--bg-color);
+    color: var(--text-main);
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* SECCIONES Y TARJETAS GENERALES */
+.card-section {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.section-title {
+    font-size: 1.4rem;
+    color: var(--text-main);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title i {
+    color: var(--primary);
+}
+
+.about-text {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+}
+
+/* GRID DE PROYECTOS */
+.projects-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    border-top: 4px solid var(--primary);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(99, 102, 241, 0.15);
+}
+
+.project-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--accent);
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* COLUMNAS PARA HABILIDADES Y EDUCACIÓN */
+.two-columns-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* ETIQUETAS (TAGS) */
+.tech-category {
+    margin-bottom: 20px;
+}
+
+.tech-category h5 {
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.soft-tag {
+    background: var(--bg-color);
+    color: var(--text-muted);
+    border: 1px solid #cbd5e1;
+}
+
+/* LISTA DE EDUCACIÓN */
+.education-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.education-list i {
+    font-size: 1.5rem;
+    color: var(--primary);
+    background: var(--primary-light);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.education-list strong {
+    color: var(--text-main);
+}
+
+.education-list span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE DESIGN (Para celulares) */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    
+    .contact-badges {
+        justify-content: center;
+    }
+    
+    .two-columns-section {
+        grid-template-columns: 1fr;
+    }
+}
